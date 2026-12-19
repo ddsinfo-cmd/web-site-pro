@@ -1,0 +1,1385 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<title>WEB SITE PRO — Criação de Sites Profissionais | Agência de Criação de Sites</title>
+<meta name="description" content="Agência de criação de sites: criação de sites profissionais, desenvolvimento de sites, criação de lojas virtuais, sites para empresas, reformulação de sites, manutenção de sites e criação de landing pages. Seu negócio merece um site profissional." />
+<meta name="keywords" content="criação de sites profissionais, desenvolvimento de sites, agência de criação de sites, criação de lojas virtuais, sites para empresas, sites para comércios, reformulação de sites, manutenção de sites, criação de landing pages" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:site_name" content="WEB SITE PRO" />
+<meta property="og:title" content="WEB SITE PRO — Criação de Sites Profissionais" />
+<meta property="og:description" content="Seu negócio merece um site profissional. Criamos sites, lojas virtuais e landing pages modernos, rápidos e preparados para o Google." />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="WEB SITE PRO — Criação de Sites Profissionais" />
+<meta name="twitter:description" content="Seu negócio merece um site profissional. Sites, lojas virtuais e landing pages para empresas de todos os portes." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23168BFF'/%3E%3Cstop offset='1' stop-color='%2327D7FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23080B12'/%3E%3Cpath d='M10 16 L20 48 L28 26 L36 48 L46 16 L40 16 L34 36 L28 20 L22 36 L16 16 Z' fill='url(%23g)'/%3E%3C/svg%3E" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "WEB SITE PRO",
+  "slogan": "Seu negócio merece um site profissional.",
+  "description": "Agência de criação de sites profissionais, desenvolvimento de sites, criação de lojas virtuais, sites para empresas, reformulação de sites, manutenção de sites e criação de landing pages.",
+  "telephone": "+55-19-99602-3522",
+  "areaServed": "BR",
+  "priceRange": "$$",
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de sites profissionais" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de lojas virtuais" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Criação de landing pages" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Reformulação e manutenção de sites" } }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#080B12; --bg2:#0C1322; --panel:#101B30; --panel2:#0E1729;
+  --blue:#168BFF; --cyan:#27D7FF; --white:#FFFFFF; --gray:#A5ADBA; --gray2:#7C8698;
+  --line:rgba(120,170,255,.16); --line2:rgba(120,170,255,.28);
+  --grad:linear-gradient(92deg,var(--blue),var(--cyan));
+  --radius:18px; --header-h:68px;
+  --shadow:0 24px 60px rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header-h) + 14px)}
+body{
+  margin:0;background:var(--bg);color:var(--white);
+  font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+h1,h2,h3,h4{font-family:"Sora","Manrope",sans-serif;line-height:1.16;margin:0;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img,svg{display:block}
+::selection{background:rgba(22,139,255,.45)}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+section{position:relative}
+.sec{padding:88px 0}
+.sec-head{max-width:720px;margin-bottom:44px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:14px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--grad);border-radius:2px}
+.sec-head.center .eyebrow::after{content:"";width:26px;height:2px;background:var(--grad);border-radius:2px}
+.sec-head h2{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:700}
+.sec-head p{color:var(--gray);margin-top:14px;font-size:1.05rem}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:13px 26px;border-radius:999px;font-weight:800;font-size:.98rem;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease;text-align:center}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primary{background:var(--grad);color:#04101F;box-shadow:0 10px 30px rgba(22,139,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(22,139,255,.45)}
+.btn-ghost{background:rgba(16,27,48,.55);border-color:var(--line2);color:var(--white)}
+.btn-ghost:hover{border-color:var(--cyan);transform:translateY(-2px)}
+.btn-wa{background:#1FAF55;color:#fff;box-shadow:0 10px 28px rgba(31,175,85,.32)}
+.btn-wa:hover{transform:translateY(-2px);background:#22c05e}
+.btn-sm{min-height:44px;padding:10px 20px;font-size:.92rem}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+
+/* ---------- Header ---------- */
+header{position:fixed;inset:0 0 auto 0;height:var(--header-h);z-index:60;background:rgba(8,11,18,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.header-in{height:100%;display:flex;align-items:center;gap:26px}
+.logo{display:flex;align-items:center;gap:11px;flex:none;min-height:44px}
+.logo-mark{width:40px;height:40px}
+.logo-name{font-family:"Sora",sans-serif;font-weight:800;font-size:1.06rem;letter-spacing:.04em;line-height:1.05}
+.logo-name span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo-tag{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gray2)}
+nav.main{display:flex;gap:4px;margin-left:auto}
+nav.main a{padding:10px 13px;border-radius:10px;font-weight:700;font-size:.94rem;color:#D7DEEA;min-height:44px;display:inline-flex;align-items:center;transition:color .15s,background .15s}
+nav.main a:hover{color:#fff;background:rgba(22,139,255,.12)}
+.header-cta{margin-left:8px;flex:none}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border-radius:12px;border:1px solid var(--line2);background:rgba(16,27,48,.6);color:#fff;align-items:center;justify-content:center}
+.burger svg{width:24px;height:24px}
+.mobile-menu{display:none;position:fixed;top:var(--header-h);left:0;right:0;z-index:59;background:rgba(9,13,23,.97);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);padding:14px 20px 22px}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:flex;align-items:center;justify-content:space-between;padding:14px 6px;font-weight:700;font-size:1.05rem;border-bottom:1px solid rgba(120,170,255,.1);min-height:52px}
+.mobile-menu a svg{width:18px;height:18px;color:var(--cyan)}
+.mobile-menu .btn{width:100%;margin-top:16px}
+
+/* ---------- Hero ---------- */
+.hero{padding:calc(var(--header-h) + 64px) 0 76px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(720px 420px at 82% -6%,rgba(22,139,255,.24),transparent 62%),
+  radial-gradient(560px 380px at 6% 18%,rgba(39,215,255,.13),transparent 60%),
+  linear-gradient(rgba(120,170,255,.05) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(120,170,255,.05) 1px,transparent 1px);
+  background-size:auto,auto,54px 54px,54px 54px;
+  mask-image:linear-gradient(180deg,#000 55%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border:1px solid var(--line2);border-radius:999px;background:rgba(16,27,48,.6);font-size:.85rem;font-weight:700;color:#CDE7FF}
+.hero-badge .dot{width:8px;height:8px;border-radius:50%;background:#2EE66B;box-shadow:0 0 0 4px rgba(46,230,107,.18)}
+.hero h1{font-size:clamp(2.15rem,4.6vw,3.45rem);font-weight:800;margin:22px 0 18px}
+.hero-sub{color:var(--gray);font-size:1.13rem;max-width:540px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 30px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px 26px;color:#C9D4E6;font-weight:700;font-size:.93rem}
+.hero-points span{display:inline-flex;align-items:center;gap:8px}
+.hero-points svg{width:18px;height:18px;color:var(--cyan)}
+
+/* CSS device mockups */
+.devices{position:relative;min-height:430px}
+.laptop{position:absolute;left:0;top:44px;width:min(500px,84%)}
+.laptop-screen{background:#0B1424;border:1px solid var(--line2);border-radius:16px 16px 4px 4px;padding:10px;box-shadow:var(--shadow)}
+.laptop-base{height:14px;margin:0 -26px;background:linear-gradient(180deg,#22314E,#101B30);border-radius:4px 4px 16px 16px;border:1px solid var(--line)}
+.browser-bar{display:flex;align-items:center;gap:6px;padding:2px 4px 9px}
+.browser-bar i{width:9px;height:9px;border-radius:50%;background:#2A3B5C}
+.browser-bar i:first-child{background:#FF5F57}.browser-bar i:nth-child(2){background:#FEBC2E}.browser-bar i:nth-child(3){background:#28C840}
+.browser-url{flex:1;margin-left:8px;background:rgba(120,170,255,.1);border-radius:7px;color:var(--gray);font-size:.68rem;font-weight:700;padding:4px 10px;letter-spacing:.02em}
+.mock-site{border-radius:10px;overflow:hidden;background:linear-gradient(160deg,#0E1B33,#0A1220);padding:22px}
+.mock-nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.mock-logo{width:74px;height:12px;border-radius:6px;background:var(--grad)}
+.mock-links{display:flex;gap:10px}
+.mock-links i{width:34px;height:8px;border-radius:4px;background:rgba(165,173,186,.45)}
+.mock-h{height:17px;border-radius:6px;background:#EAF2FF;margin-bottom:9px}
+.mock-h.w70{width:72%}.mock-h.w45{width:46%;background:var(--grad)}
+.mock-p{height:9px;border-radius:5px;background:rgba(165,173,186,.5);margin:14px 0 6px}
+.mock-p.w85{width:85%}.mock-p.w60{width:60%}
+.mock-btns{display:flex;gap:10px;margin-top:18px}
+.mock-btn{height:30px;width:104px;border-radius:999px;background:var(--grad)}
+.mock-btn.alt{background:transparent;border:1.5px solid rgba(120,170,255,.5)}
+.mock-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.mock-card{background:rgba(22,139,255,.09);border:1px solid var(--line);border-radius:12px;padding:13px}
+.mock-card i{display:block;width:26px;height:26px;border-radius:8px;background:var(--grad);margin-bottom:10px}
+.mock-card b{display:block;height:9px;border-radius:5px;background:rgba(234,242,255,.85);margin-bottom:7px}
+.mock-card s{display:block;height:7px;border-radius:4px;background:rgba(165,173,186,.45);text-decoration:none}
+.phone{position:absolute;right:0;bottom:0;width:158px;background:#0B1424;border:1px solid var(--line2);border-radius:30px;padding:9px;box-shadow:var(--shadow);z-index:2}
+.phone-notch{width:52px;height:6px;border-radius:4px;background:#22314E;margin:2px auto 10px}
+.phone-site{border-radius:22px;background:linear-gradient(170deg,#10203C,#0A1220);padding:16px 13px}
+.phone-site .mock-h{height:13px}
+.phone-wa{margin-top:14px;height:34px;border-radius:999px;background:#1FAF55;display:flex;align-items:center;justify-content:center;gap:6px;color:#fff;font-size:.66rem;font-weight:800}
+.phone-wa svg{width:14px;height:14px}
+.tablet{position:absolute;right:64px;top:-16px;width:212px;background:#0B1424;border:1px solid var(--line2);border-radius:18px;padding:9px;box-shadow:var(--shadow);transform:rotate(2deg)}
+.tablet-site{border-radius:11px;background:linear-gradient(160deg,#13263F,#0A1220);padding:15px}
+.tablet-site .mock-h{height:12px}
+.float-chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;background:rgba(13,22,40,.92);border:1px solid var(--line2);border-radius:14px;padding:11px 15px;box-shadow:var(--shadow);font-size:.82rem;font-weight:800}
+.float-chip small{display:block;color:var(--gray);font-weight:600;font-size:.72rem}
+.float-chip .fc-ic{width:34px;height:34px;flex:none;border-radius:10px;background:rgba(22,139,255,.16);display:flex;align-items:center;justify-content:center;color:var(--cyan)}
+.float-chip svg{width:19px;height:19px}
+.chip-google{left:-8px;bottom:56px}
+.chip-wa{right:6px;top:196px}
+
+/* ---------- Cards / grids ---------- */
+.grid{display:grid;gap:20px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:linear-gradient(165deg,rgba(22,139,255,.07),rgba(16,27,48,.55) 55%);border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);border-color:var(--line2)}
+.icon-box{width:52px;height:52px;border-radius:15px;background:linear-gradient(150deg,rgba(22,139,255,.28),rgba(39,215,255,.12));border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;color:var(--cyan);margin-bottom:18px}
+.icon-box svg{width:26px;height:26px}
+.card h3{font-size:1.12rem;font-weight:700;margin-bottom:9px}
+.card p{color:var(--gray);font-size:.96rem}
+.alt-bg{background:linear-gradient(180deg,transparent,rgba(16,27,48,.5) 12%,rgba(16,27,48,.5) 88%,transparent)}
+
+/* CTA strip */
+.cta-strip{border:1px solid var(--line2);border-radius:24px;padding:44px;background:
+  radial-gradient(520px 240px at 88% 0%,rgba(39,215,255,.2),transparent 60%),
+  linear-gradient(120deg,#0D1D3A,#0A1426);display:flex;align-items:center;gap:34px;flex-wrap:wrap}
+.cta-strip h2{font-size:clamp(1.55rem,3vw,2.15rem);font-weight:800;flex:1 1 420px}
+.cta-strip p{color:var(--gray);margin-top:10px;max-width:560px}
+.cta-strip .actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* Segments */
+.seg-card{padding:24px}
+.seg-card .icon-box{width:46px;height:46px;border-radius:13px;margin-bottom:15px}
+.seg-card .icon-box svg{width:23px;height:23px}
+.seg-card h3{font-size:1.02rem}
+.seg-card p{font-size:.9rem}
+
+/* Services */
+.svc-card{display:flex;flex-direction:column}
+.svc-card ul{list-style:none;margin:16px 0 20px;padding:0;display:grid;gap:8px}
+.svc-card li{display:flex;gap:9px;color:#C9D4E6;font-size:.9rem;font-weight:600;align-items:flex-start}
+.svc-card li svg{width:17px;height:17px;color:var(--cyan);flex:none;margin-top:3px}
+.svc-cta{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--cyan);min-height:44px;padding:6px 0}
+.svc-cta svg{width:18px;height:18px;transition:transform .18s}
+.svc-cta:hover svg{transform:translateX(4px)}
+
+/* Portfolio */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.filter-btn{min-height:44px;padding:10px 19px;border-radius:999px;border:1px solid var(--line2);background:rgba(16,27,48,.55);color:#D7DEEA;font-weight:800;font-size:.92rem;transition:all .16s}
+.filter-btn:hover{border-color:var(--cyan);color:#fff}
+.filter-btn.active{background:var(--grad);color:#04101F;border-color:transparent}
+.proj-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.proj-thumb{position:relative;padding:16px 16px 0}
+.proj-frame{border:1px solid var(--line2);border-bottom:none;border-radius:14px 14px 0 0;background:#0B1424;padding:9px 9px 0}
+.proj-screen{border-radius:9px 9px 0 0;padding:18px 16px 22px;min-height:158px}
+.proj-screen .mock-h{height:13px}
+.proj-screen .mock-p{margin-top:11px}
+.proj-screen .mock-btn{height:24px;width:84px;margin-top:14px}
+.proj-badge{position:absolute;top:26px;right:26px;z-index:2;background:rgba(8,11,18,.85);border:1px solid var(--line2);color:#CDE7FF;font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.proj-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+.proj-cat{font-size:.74rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--cyan);margin-bottom:7px}
+.proj-body h3{font-size:1.14rem}
+.proj-body p{margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0 18px}
+.chip{font-size:.74rem;font-weight:700;color:#C9D4E6;border:1px solid var(--line);background:rgba(22,139,255,.08);padding:5px 10px;border-radius:999px}
+.proj-body .btn{margin-top:auto;align-self:flex-start}
+.proj-card.hidden{display:none}
+.port-note{color:var(--gray2);font-size:.9rem;margin-top:26px;text-align:center}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:step}
+.step{position:relative;padding:28px 22px}
+.step-num{font-family:"Sora",sans-serif;font-size:2rem;font-weight:800;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1;margin-bottom:14px}
+.step h3{font-size:1.02rem;margin-bottom:8px}
+.step p{font-size:.9rem}
+
+/* Plans */
+.plan-card{display:flex;flex-direction:column;padding:34px 30px}
+.plan-card.featured{border-color:rgba(39,215,255,.55);background:linear-gradient(170deg,rgba(22,139,255,.16),rgba(16,27,48,.7) 60%);box-shadow:0 24px 54px rgba(22,139,255,.18)}
+.plan-tag{align-self:flex-start;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#04101F;background:var(--grad);padding:5px 12px;border-radius:999px;margin-bottom:16px}
+.plan-card h3{font-size:1.5rem;font-weight:800}
+.plan-for{color:var(--gray);margin:9px 0 22px;font-size:.97rem}
+.plan-card ul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:11px}
+.plan-card li{display:flex;gap:10px;font-weight:600;color:#DCE6F4;font-size:.96rem;align-items:flex-start}
+.plan-card li svg{width:19px;height:19px;color:var(--cyan);flex:none;margin-top:2px}
+.plan-card .btn{margin-top:auto;width:100%}
+.plans-note{text-align:center;color:var(--gray);margin-top:28px;font-size:.95rem}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.about-card h3{display:flex;align-items:center;gap:12px;font-size:1.2rem;margin-bottom:12px}
+.about-card h3 .icon-box{margin:0;width:44px;height:44px;border-radius:13px}
+.about-card h3 .icon-box svg{width:22px;height:22px}
+.about-card p{font-size:1.04rem;color:#D7DEEA}
+.values{display:flex;flex-wrap:wrap;gap:11px;margin-top:22px}
+.value{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line2);background:rgba(22,139,255,.08);border-radius:999px;padding:11px 18px;font-weight:800;font-size:.95rem}
+.value svg{width:17px;height:17px;color:var(--cyan)}
+
+/* ---------- Form / Contact ---------- */
+.contact-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:44px;align-items:start}
+.contact-info h2{font-size:clamp(1.75rem,3.4vw,2.4rem);font-weight:800}
+.contact-info>p{color:var(--gray);margin:16px 0 28px;font-size:1.05rem}
+.contact-ways{display:grid;gap:14px}
+.contact-way{display:flex;gap:16px;align-items:center;border:1px solid var(--line);background:rgba(16,27,48,.5);border-radius:16px;padding:18px 20px;transition:border-color .18s,transform .18s}
+a.contact-way:hover{border-color:var(--line2);transform:translateY(-2px)}
+.contact-way .icon-box{margin:0;width:48px;height:48px;flex:none}
+.contact-way b{display:block;font-size:1rem}
+.contact-way span{color:var(--gray);font-size:.92rem}
+.form-card{background:linear-gradient(170deg,rgba(22,139,255,.1),rgba(13,21,38,.85) 45%);border:1px solid var(--line2);border-radius:24px;padding:34px;box-shadow:var(--shadow)}
+.form-card h3{font-size:1.35rem;font-weight:800}
+.form-sub{color:var(--gray);font-size:.95rem;margin:8px 0 24px}
+.progress{height:8px;border-radius:99px;background:rgba(120,170,255,.14);overflow:hidden;margin-bottom:12px}
+.progress-bar{height:100%;width:25%;background:var(--grad);border-radius:99px;transition:width .35s ease}
+.step-labels{display:flex;justify-content:space-between;gap:6px;margin-bottom:26px}
+.step-labels span{font-size:.74rem;font-weight:800;color:var(--gray2);letter-spacing:.03em;text-align:center;flex:1}
+.step-labels span.on{color:var(--cyan)}
+.form-step{display:none}
+.form-step.active{display:block;animation:fadeIn .3s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.field{margin-bottom:18px}
+.field label{display:block;font-weight:800;font-size:.92rem;margin-bottom:8px}
+.field label .req{color:var(--cyan)}
+.field input[type="text"],.field input[type="email"],.field input[type="tel"],.field select,.field textarea{
+  width:100%;min-height:52px;background:rgba(8,13,24,.75);border:1px solid var(--line2);border-radius:13px;
+  color:#fff;font:inherit;font-size:1rem;padding:13px 16px;outline:none;transition:border-color .15s,box-shadow .15s}
+.field textarea{min-height:110px;resize:vertical}
+.field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2327D7FF' stroke-width='2.4'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(39,215,255,.18)}
+.field .error-msg{display:none;color:#FF8A8A;font-size:.85rem;font-weight:700;margin-top:7px}
+.field.invalid input,.field.invalid select{border-color:#FF6B6B}
+.field.invalid .error-msg{display:block}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.radio-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.radio-card{position:relative}
+.radio-card input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.radio-card .rc-body{display:flex;align-items:center;gap:12px;border:1px solid var(--line2);background:rgba(8,13,24,.6);border-radius:14px;padding:16px;font-weight:800;font-size:.95rem;min-height:60px;transition:all .15s}
+.radio-card .rc-body svg{width:22px;height:22px;color:var(--cyan);flex:none}
+.radio-card input:checked + .rc-body{border-color:var(--cyan);background:rgba(22,139,255,.16);box-shadow:0 0 0 3px rgba(39,215,255,.15)}
+.radio-card input:focus-visible + .rc-body{outline:2px solid var(--cyan);outline-offset:2px}
+.check-grid{display:flex;flex-wrap:wrap;gap:10px}
+.check-chip{position:relative}
+.check-chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.check-chip span{display:inline-flex;align-items:center;min-height:44px;padding:10px 17px;border-radius:999px;border:1px solid var(--line2);background:rgba(8,13,24,.6);font-weight:700;font-size:.9rem;transition:all .15s}
+.check-chip input:checked + span{background:var(--grad);color:#04101F;border-color:transparent}
+.check-chip input:focus-visible + span{outline:2px solid var(--cyan);outline-offset:2px}
+.summary-box{border:1px solid var(--line);background:rgba(8,13,24,.65);border-radius:16px;padding:22px;margin-bottom:20px}
+.summary-box h4{font-size:1rem;margin-bottom:14px}
+.summary-box dl{margin:0;display:grid;gap:10px}
+.summary-box .row{display:grid;grid-template-columns:150px 1fr;gap:14px;font-size:.94rem}
+.summary-box dt{color:var(--gray2);font-weight:800}
+.summary-box dd{margin:0;color:#E6EEFA;font-weight:600;word-break:break-word}
+.lgpd{display:flex;gap:13px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:rgba(22,139,255,.06);cursor:pointer}
+.lgpd input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--blue)}
+.lgpd span{font-size:.9rem;color:#C9D4E6}
+.lgpd.invalid{border-color:#FF6B6B}
+.form-nav{display:flex;gap:12px;margin-top:26px}
+.form-nav .btn{flex:1}
+.form-nav .btn-back{flex:0 0 auto}
+.form-hint{color:var(--gray2);font-size:.85rem;text-align:center;margin-top:16px}
+
+/* Final CTA */
+.final-cta{text-align:center;padding:84px 0 96px;overflow:hidden}
+.final-cta::before{content:"";position:absolute;inset:0;background:radial-gradient(640px 320px at 50% 110%,rgba(22,139,255,.28),transparent 65%)}
+.final-cta .wrap{position:relative}
+.final-cta h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:800;max-width:760px;margin:0 auto 16px}
+.final-cta p{color:var(--gray);font-size:1.08rem;max-width:600px;margin:0 auto 32px}
+.final-cta .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+footer{border-top:1px solid var(--line);background:#060A11;padding:56px 0 calc(34px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+.footer-grid p{color:var(--gray);font-size:.94rem;margin-top:16px;max-width:320px}
+.footer-grid h4{font-size:.92rem;letter-spacing:.1em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.footer-grid ul a{color:var(--gray);font-weight:600;font-size:.94rem;display:inline-flex;align-items:center;min-height:36px;padding:4px 0}
+.footer-grid ul a:hover{color:var(--cyan)}
+.footer-bottom{border-top:1px solid rgba(120,170,255,.1);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--gray2);font-size:.87rem}
+
+/* Floating WhatsApp */
+.wa-float{position:fixed;right:20px;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:65;width:60px;height:60px;border-radius:50%;background:#1FAF55;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(31,175,85,.45);transition:transform .18s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:30px;height:30px;color:#fff}
+.wa-float::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid rgba(46,230,107,.5);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(.88);opacity:1}70%{transform:scale(1.12);opacity:0}100%{opacity:0}}
+
+/* Modal */
+.modal-backdrop{display:none;position:fixed;inset:0;z-index:80;background:rgba(4,7,13,.78);backdrop-filter:blur(6px);padding:20px;overflow-y:auto}
+.modal-backdrop.open{display:flex;align-items:center;justify-content:center}
+.modal{background:linear-gradient(170deg,#0F1D38,#0A1322);border:1px solid var(--line2);border-radius:24px;max-width:640px;width:100%;padding:30px;box-shadow:var(--shadow);animation:fadeIn .25s ease}
+.modal-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.modal-close{width:44px;height:44px;flex:none;border-radius:12px;border:1px solid var(--line2);background:rgba(16,27,48,.6);color:#fff;display:flex;align-items:center;justify-content:center}
+.modal-close svg{width:20px;height:20px}
+.modal .proj-screen{min-height:190px;border-radius:14px;margin-bottom:20px}
+.modal p{color:var(--gray)}
+.modal .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.modal .actions .btn{flex:1}
+
+/* Entrada suave sem ocultar conteúdo: tudo visível mesmo sem rolagem/animação */
+.reveal{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1080px){
+  nav.main{display:none}
+  .header-cta{display:none}
+  .burger{display:inline-flex}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:56px}
+  .devices{max-width:560px}
+  .g3{grid-template-columns:1fr 1fr}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .contact-grid{gap:36px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .sec{padding:64px 0}
+  .hero{padding-top:calc(var(--header-h) + 42px)}
+  .g3,.g4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .field-row,.radio-grid{grid-template-columns:1fr}
+  .form-card{padding:26px 20px}
+  .cta-strip{padding:32px 24px}
+  .cta-strip .actions,.cta-strip .actions .btn{width:100%}
+  .hero-actions .btn{flex:1 1 100%}
+  .devices{min-height:360px}
+  .tablet{display:none}
+  .phone{width:132px}
+  .chip-google{bottom:118px;left:0}
+  .chip-wa{display:none}
+  .summary-box .row{grid-template-columns:1fr;gap:2px}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .step-labels span{font-size:.66rem}
+  .modal{padding:24px 20px}
+  .logo-tag{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<!-- Ícones (sprite SVG inline) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#168BFF"/><stop offset="1" stop-color="#27D7FF"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-logo" viewBox="0 0 64 64">
+    <rect x="2" y="2" width="60" height="60" rx="15" fill="#0D1830" stroke="rgba(120,170,255,.4)"/>
+    <path d="M11 17 L21 48 L28.5 27 L36 48 L46 17 L40.5 17 L35 36.5 L28.5 20.5 L22 36.5 L16.5 17 Z" fill="url(#logoGrad)"/>
+    <circle cx="50" cy="44" r="3.4" fill="#27D7FF"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24m4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.07-.13-.56-1.35-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C7 16.5 3.5 13.3 3.5 9.6 3.5 7 5.5 5 8 5c1.7 0 3.2.9 4 2.2C12.8 5.9 14.3 5 16 5c2.5 0 4.5 2 4.5 4.6 0 3.7-3.5 6.9-8.5 10.9z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7 5.5 3h13L20 7M4 7v13h16V7M4 7h16M9.5 20v-6h5v6"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="17.5" cy="20" r="1.6"/><path d="M3 3h2l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-food" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v8M3 3v4a2 2 0 0 0 4 0V3M5 11v10M19 3c-1.7 1-2.5 3.2-2.5 5.5 0 2 .9 3.5 2.5 3.5v9"/></symbol>
+  <symbol id="i-health" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C7 17 3.5 13.8 3.5 10A4.6 4.6 0 0 1 12 6.6 4.6 4.6 0 0 1 20.5 10c0 3.8-3.5 7-8.5 11z"/><path d="M4 12h4l1.5-3 2.5 5L13.5 12H20"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M7 21h10M12 6H5m7 0h7M5 6l-2.5 6a3.6 3.6 0 0 0 5 0L5 6zm14 0l-2.5 6a3.6 3.6 0 0 0 5 0L19 6z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 9-8 9 8M5.5 9.5V21h13V9.5M10 21v-6h4v6"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4.2 4.2 0 0 1 5.6-4L17.6 5l1.4 2.8 2.9-.6a4.2 4.2 0 0 1-5.4 4.4L8 20.2a2 2 0 0 1-2.8-2.8l8.6-8.6a4.2 4.2 0 0 1 .7-2.3z"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2.5"/><path d="M9 8V6a3 3 0 0 1 3-3v0a3 3 0 0 1 3 3v2M3 13h18"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c1.2-3.6 4-5.5 7.5-5.5s6.3 1.9 7.5 5.5"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 3v5h-5"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 4.5a2.1 2.1 0 0 1 3 3L8 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a8 8 0 1 1 16 0"/><path d="m12 15 4.5-5.5"/><path d="M3 19h18"/></symbol>
+  <symbol id="i-puzzle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4a2.5 2.5 0 1 1 5 0h5v5a2.5 2.5 0 1 0 0 5v5h-5a2.5 2.5 0 1 0-5 0H4v-5a2.5 2.5 0 1 0 0-5V4z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v17M3 21h18M15 10h3a1 1 0 0 1 1 1v10M8.5 7h3M8.5 11h3M8.5 15h3"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H20v15H5.5A1.5 1.5 0 0 0 4 19.5zM4 19.5V4.5M20 18v3H5.5"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 2.5V7M14 2.5V7M10 17v4.5M14 17v4.5M2.5 10H7M2.5 14H7M17 10h4.5M17 14h4.5"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l6 4v-4l6 4V5h4v16zM3 21h18"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.8 18-3.7-7.5L3 9.8z"/></symbol>
+  <symbol id="i-dumbbell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M3.5 9v6M17.5 6.5v11M20.5 9v6M6.5 12h11"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c1-3.2 3.4-4.8 6.5-4.8s5.5 1.6 6.5 4.8M16 5.6a3.5 3.5 0 0 1 0 5.8M18.5 15.5c1.5.7 2.6 2.2 3 4.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4zM19 16.5l.8 2.2 2.2.8-2.2.8L19 22.5l-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4m0 1h13l-2.5 3.5L18 12H5"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-layout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M9.5 9.5V20"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#inicio" aria-label="WEB SITE PRO — início">
+      <svg class="logo-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+      <span class="logo-name">WEB SITE <span>PRO</span><span class="logo-tag">Agência digital</span></span>
+    </a>
+    <nav class="main" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#segmentos">Segmentos</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#planos">Planos</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="#orcamento">Solicitar orçamento</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <nav aria-label="Menu móvel">
+    <a href="#inicio">Início <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="#servicos">Serviços <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="#segmentos">Segmentos <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="#portfolio">Portfólio <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="#planos">Planos <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="#sobre">Sobre nós <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    <a href="#contato">Contato <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </nav>
+  <a class="btn btn-primary" href="#orcamento">Solicitar orçamento</a>
+</div>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge"><span class="dot"></span> Seu negócio merece um site profissional.</span>
+      <h1>Seu próximo cliente pode estar <span class="grad-text">procurando por você</span> agora.</h1>
+      <p class="hero-sub">Desenvolvemos sites profissionais, modernos e estratégicos para empresas, comércios e profissionais que querem crescer na internet.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#orcamento">Quero meu site <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#portfolio">Conhecer projetos</a>
+      </div>
+      <div class="hero-points">
+        <span><svg aria-hidden="true"><use href="#i-check"/></svg> Design responsivo</span>
+        <span><svg aria-hidden="true"><use href="#i-check"/></svg> Botão de WhatsApp</span>
+        <span><svg aria-hidden="true"><use href="#i-check"/></svg> Estrutura para o Google</span>
+      </div>
+    </div>
+    <div class="devices" aria-hidden="true">
+      <div class="tablet">
+        <div class="tablet-site">
+          <div class="mock-logo" style="width:52px"></div>
+          <div class="mock-h" style="width:88%;margin-top:16px"></div>
+          <div class="mock-h w45"></div>
+          <div class="mock-p w85"></div>
+          <div class="mock-p w60"></div>
+          <div class="mock-btn" style="margin-top:14px;height:24px;width:82px"></div>
+        </div>
+      </div>
+      <div class="laptop">
+        <div class="laptop-screen">
+          <div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">www.suaempresa.com.br</span></div>
+          <div class="mock-site">
+            <div class="mock-nav"><span class="mock-logo"></span><span class="mock-links"><i></i><i></i><i></i><i></i></span></div>
+            <div class="mock-h w70"></div>
+            <div class="mock-h w45"></div>
+            <div class="mock-p w85"></div>
+            <div class="mock-p w60"></div>
+            <div class="mock-btns"><span class="mock-btn"></span><span class="mock-btn alt"></span></div>
+            <div class="mock-cards">
+              <span class="mock-card"><i></i><b></b><s></s></span>
+              <span class="mock-card"><i></i><b></b><s></s></span>
+              <span class="mock-card"><i></i><b></b><s></s></span>
+            </div>
+          </div>
+        </div>
+        <div class="laptop-base"></div>
+      </div>
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-site">
+          <div class="mock-logo" style="width:46px;height:10px"></div>
+          <div class="mock-h" style="width:92%;margin-top:15px"></div>
+          <div class="mock-h w45"></div>
+          <div class="mock-p w85"></div>
+          <div class="mock-p w60"></div>
+          <div class="phone-wa"><svg><use href="#i-wa"/></svg> Pedir pelo WhatsApp</div>
+        </div>
+      </div>
+      <div class="float-chip chip-google">
+        <span class="fc-ic"><svg><use href="#i-search"/></svg></span>
+        <span>Encontrado no Google<small>Estrutura preparada para SEO</small></span>
+      </div>
+      <div class="float-chip chip-wa">
+        <span class="fc-ic"><svg><use href="#i-wa"/></svg></span>
+        <span>Contato direto<small>Cliente chama no WhatsApp</small></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFÍCIOS ============ -->
+<section class="sec" id="beneficios" style="padding-top:36px">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Por que ter um site</span>
+      <h2>Um site profissional muda a forma como seus clientes enxergam sua empresa</h2>
+      <p>Quem procura um produto ou serviço hoje começa pelo Google e pelo celular. Esteja lá, com uma presença à altura do seu negócio.</p>
+    </div>
+    <div class="grid g3">
+      <article class="card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Mais credibilidade</h3><p>Um site bem feito transmite confiança imediata e mostra que sua empresa é séria, organizada e profissional.</p></article>
+      <article class="card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-globe"/></svg></div><h3>Presença digital profissional</h3><p>Sua empresa visível 24 horas por dia, com endereço próprio na internet — sem depender só das redes sociais.</p></article>
+      <article class="card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-trend"/></svg></div><h3>Mais oportunidades de negócios</h3><p>Botões de WhatsApp, formulários e chamadas estratégicas transformam visitantes em pedidos de orçamento.</p></article>
+      <article class="card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Experiência perfeita em celulares</h3><p>Layout responsivo que se adapta a celular, tablet e computador, com carregamento rápido em qualquer conexão.</p></article>
+      <article class="card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-search"/></svg></div><h3>Estrutura preparada para o Google</h3><p>Títulos, descrições e conteúdo organizados para sua empresa ser encontrada nas buscas da sua região e do seu ramo.</p></article>
+      <article class="card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-heart"/></svg></div><h3>Atendimento personalizado</h3><p>Cada projeto é pensado para o seu negócio: você fala direto com quem cria, sem robôs e sem pacotes engessados.</p></article>
+    </div>
+  </div>
+</section>
+
+<section style="padding:6px 0 30px">
+  <div class="wrap">
+    <div class="cta-strip reveal">
+      <div style="flex:1 1 420px">
+        <h2>Seu concorrente já tem um site. <span class="grad-text">E você?</span></h2>
+        <p>Enquanto você espera, clientes da sua cidade encontram outras empresas. Peça um orçamento sem compromisso e descubra como começar.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="#orcamento">Solicitar orçamento</a>
+        <a class="btn btn-wa" href="#contato" data-wa="Olá! Vim pelo site da WEB SITE PRO e quero saber mais sobre criar um site para o meu negócio."><svg aria-hidden="true"><use href="#i-wa"/></svg> Falar com especialista</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SEGMENTOS ============ -->
+<section class="sec alt-bg" id="segmentos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Segmentos atendidos</span>
+      <h2>Um site para cada tipo de negócio</h2>
+      <p>Do pequeno comércio à grande empresa: criamos a solução certa para o seu segmento, com as informações e os recursos que o seu cliente procura.</p>
+    </div>
+    <div class="grid g4">
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-store"/></svg></div><h3>Comércio e varejo</h3><p>Vitrine de produtos, promoções e botão de compra ou pedido direto no WhatsApp.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-food"/></svg></div><h3>Restaurantes e gastronomia</h3><p>Cardápio digital, reservas e pedidos online para encher a casa e o delivery.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-health"/></svg></div><h3>Saúde e estética</h3><p>Especialidades, equipe e agendamento online com a credibilidade que a área exige.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-scale"/></svg></div><h3>Advocacia</h3><p>Áreas de atuação e contato direto, com imagem sóbria e profissional.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-home"/></svg></div><h3>Imobiliárias</h3><p>Catálogo de imóveis com busca, fotos e contato rápido com o corretor.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-building"/></svg></div><h3>Construção civil</h3><p>Obras entregues, serviços e pedidos de orçamento para construtoras e empreiteiras.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-wrench"/></svg></div><h3>Oficinas e automotivo</h3><p>Serviços, agendamento de revisão e orçamento rápido pelo WhatsApp.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-book"/></svg></div><h3>Educação</h3><p>Cursos, matrículas e área do aluno para escolas, cursos livres e professores.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-chip"/></svg></div><h3>Tecnologia</h3><p>Apresentação de produtos e serviços digitais com visual à altura do setor.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-factory"/></svg></div><h3>Indústria</h3><p>Catálogo técnico, representantes e canal comercial para o mercado B2B.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-plane"/></svg></div><h3>Turismo</h3><p>Passeios, hospedagem e reservas para agências, pousadas e guias locais.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-dumbbell"/></svg></div><h3>Academias</h3><p>Planos, horários de aulas e matrícula online para academias e estúdios.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></div><h3>Serviços profissionais</h3><p>Portfólio e pedidos de orçamento para prestadores de todos os ramos.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-store"/></svg></div><h3>Pequenas empresas</h3><p>Presença completa e acessível para sair na frente da concorrência local.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-building"/></svg></div><h3>Grandes empresas</h3><p>Estrutura robusta, múltiplas páginas e integrações com seus sistemas.</p></article>
+      <article class="card seg-card reveal"><div class="icon-box"><svg aria-hidden="true"><use href="#i-user"/></svg></div><h3>Empreendedores individuais</h3><p>Sua marca pessoal com página própria, serviços e contato em um clique.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVIÇOS ============ -->
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Nossos serviços</span>
+      <h2>Transforme sua presença digital em oportunidades</h2>
+      <p>Criação, reformulação e manutenção de sites para qualquer nicho. Escolha o serviço ideal e peça um orçamento sob medida.</p>
+    </div>
+    <div class="grid g4" id="servicesGrid"><!-- preenchido via script a partir da lista de serviços --></div>
+  </div>
+</section>
+
+<!-- ============ PORTFÓLIO ============ -->
+<section class="sec alt-bg" id="portfolio">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Portfólio</span>
+      <h2>Projetos em destaque</h2>
+      <p>Conceitos demonstrativos que mostram o padrão visual e os recursos que podemos criar para o seu negócio. Filtre por categoria e visualize cada demonstração.</p>
+    </div>
+    <div class="filters reveal" role="group" aria-label="Filtrar projetos por categoria">
+      <button class="filter-btn active" data-filter="todos">Todos</button>
+      <button class="filter-btn" data-filter="institucional">Institucional</button>
+      <button class="filter-btn" data-filter="comercio">Comércio</button>
+      <button class="filter-btn" data-filter="saude">Saúde</button>
+      <button class="filter-btn" data-filter="gastronomia">Gastronomia</button>
+      <button class="filter-btn" data-filter="servicos">Serviços</button>
+      <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+      <button class="filter-btn" data-filter="landing">Landing pages</button>
+    </div>
+    <div class="grid g4" id="portfolioGrid"><!-- preenchido via script a partir da lista de projetos --></div>
+    <p class="port-note">Todos os projetos acima são <strong>conceitos demonstrativos</strong> criados para apresentar estilos e recursos — não são clientes reais. O seu projeto pode ser o próximo.</p>
+  </div>
+</section>
+
+<!-- ============ PROCESSO ============ -->
+<section class="sec" id="processo">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Como trabalhamos</span>
+      <h2>Do primeiro contato ao site no ar</h2>
+      <p>Um processo simples e transparente, para você acompanhar cada etapa sem dor de cabeça.</p>
+    </div>
+    <div class="steps">
+      <article class="card step reveal"><div class="step-num">01</div><h3>Conversa inicial</h3><p>Você conta sobre o seu negócio, seus objetivos e o que espera do site.</p></article>
+      <article class="card step reveal"><div class="step-num">02</div><h3>Proposta sob medida</h3><p>Montamos o escopo ideal para o seu momento, com prazo e investimento claros.</p></article>
+      <article class="card step reveal"><div class="step-num">03</div><h3>Design exclusivo</h3><p>Criamos o visual do site com a identidade da sua marca e você aprova cada tela.</p></article>
+      <article class="card step reveal"><div class="step-num">04</div><h3>Desenvolvimento</h3><p>Construímos o site rápido, responsivo e preparado para o Google e o WhatsApp.</p></article>
+      <article class="card step reveal"><div class="step-num">05</div><h3>Publicação e suporte</h3><p>Site no ar, testes completos e acompanhamento para ajustes e atualizações.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANOS ============ -->
+<section class="sec alt-bg" id="planos">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Planos</span>
+      <h2>Escolha o plano ideal para o seu momento</h2>
+      <p>Sem preços engessados: cada projeto é orçado conforme o escopo. Solicite uma proposta e receba os valores sob medida para o seu negócio.</p>
+    </div>
+    <div class="grid g3" style="align-items:stretch">
+      <article class="card plan-card reveal">
+        <h3>Start</h3>
+        <p class="plan-for">Para pequenos negócios que precisam de presença digital profissional.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Site profissional</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Design responsivo</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Página inicial completa</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Seções institucionais</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Formulário de contato</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Botão de WhatsApp</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> SEO básico</li>
+        </ul>
+        <button class="btn btn-ghost" data-plan="Start">Solicitar orçamento</button>
+      </article>
+      <article class="card plan-card featured reveal">
+        <span class="plan-tag">Mais procurado</span>
+        <h3>Business</h3>
+        <p class="plan-for">Para empresas que desejam ampliar sua presença digital e gerar mais contatos.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Site personalizado</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Páginas adicionais</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Design exclusivo</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Integração com redes sociais</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> SEO otimizado</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Formulários avançados</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Integrações comerciais</li>
+        </ul>
+        <button class="btn btn-primary" data-plan="Business">Solicitar orçamento</button>
+      </article>
+      <article class="card plan-card reveal">
+        <h3>Premium</h3>
+        <p class="plan-for">Para projetos personalizados e empresas que precisam de recursos avançados.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Desenvolvimento personalizado</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Estrutura avançada</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Funcionalidades especiais</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Integrações e automações</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Otimização de desempenho</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Recursos adicionais conforme o escopo</li>
+        </ul>
+        <button class="btn btn-ghost" data-plan="Premium">Solicitar orçamento</button>
+      </article>
+    </div>
+    <p class="plans-note">Não sabe qual plano combina com você? <a href="#contato" data-wa="Olá! Vim pelo site da WEB SITE PRO e quero ajuda para escolher o plano ideal para o meu negócio." style="color:var(--cyan);font-weight:800">Fale com um especialista</a> e a gente indica o caminho.</p>
+  </div>
+</section>
+
+<!-- ============ SOBRE ============ -->
+<section class="sec" id="sobre">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Sobre nós</span>
+      <h2>Uma agência dedicada a transformar negócios pela presença digital</h2>
+      <p>A WEB SITE PRO nasceu para ajudar empresas, comércios e profissionais a conquistarem espaço na internet com sites modernos, rápidos e estratégicos — sem complicação e com atendimento próximo.</p>
+    </div>
+    <div class="about-grid">
+      <article class="card about-card reveal">
+        <h3><span class="icon-box"><svg aria-hidden="true"><use href="#i-target"/></svg></span> Nossa missão</h3>
+        <p>Criar soluções digitais que ajudem empresas e empreendedores a conquistar espaço na internet.</p>
+      </article>
+      <article class="card about-card reveal">
+        <h3><span class="icon-box"><svg aria-hidden="true"><use href="#i-eye"/></svg></span> Nossa visão</h3>
+        <p>Ser reconhecida pela qualidade, inovação e compromisso com os resultados dos clientes.</p>
+      </article>
+    </div>
+    <div class="reveal" style="margin-top:34px">
+      <h3 style="font-size:1.15rem;margin-bottom:6px">Nossos valores</h3>
+      <div class="values">
+        <span class="value"><svg aria-hidden="true"><use href="#i-check"/></svg> Transparência</span>
+        <span class="value"><svg aria-hidden="true"><use href="#i-spark"/></svg> Criatividade</span>
+        <span class="value"><svg aria-hidden="true"><use href="#i-shield"/></svg> Qualidade</span>
+        <span class="value"><svg aria-hidden="true"><use href="#i-flag"/></svg> Compromisso</span>
+        <span class="value"><svg aria-hidden="true"><use href="#i-trend"/></svg> Inovação</span>
+        <span class="value"><svg aria-hidden="true"><use href="#i-heart"/></svg> Atendimento personalizado</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO / ORÇAMENTO ============ -->
+<section class="sec alt-bg" id="contato">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">Contato</span>
+      <h2>Comece hoje a construir sua presença digital</h2>
+      <p>Preencha o formulário ao lado ou chame direto no WhatsApp. Retornamos com uma proposta sob medida para o seu negócio, sem compromisso.</p>
+      <div class="contact-ways">
+        <a class="contact-way" href="#orcamento" data-wa="Olá! Vim pelo site da WEB SITE PRO e quero falar com um especialista sobre criar um site.">
+          <span class="icon-box"><svg aria-hidden="true"><use href="#i-wa"/></svg></span>
+          <span><b>WhatsApp comercial</b><span>(19) 99602-3522 — toque para conversar</span></span>
+        </a>
+        <a class="contact-way" href="#orcamento">
+          <span class="icon-box"><svg aria-hidden="true"><use href="#i-edit"/></svg></span>
+          <span><b>Formulário de orçamento</b><span>4 etapas rápidas, leva menos de 2 minutos</span></span>
+        </a>
+        <div class="contact-way">
+          <span class="icon-box"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
+          <span><b>Atendimento personalizado</b><span>Você fala direto com quem cria o seu site</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-card reveal" id="orcamento">
+      <h3>Solicitar orçamento</h3>
+      <p class="form-sub">Conte sobre o seu projeto. Ao enviar, abrimos o WhatsApp com a mensagem pronta para você confirmar.</p>
+      <div class="progress" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
+      <div class="step-labels" aria-hidden="true">
+        <span class="on" data-step-label="1">1 · Seus dados</span>
+        <span data-step-label="2">2 · Projeto</span>
+        <span data-step-label="3">3 · Negócio</span>
+        <span data-step-label="4">4 · Resumo</span>
+      </div>
+      <form id="quoteForm" novalidate>
+        <!-- Etapa 1 -->
+        <div class="form-step active" data-step="1">
+          <div class="field">
+            <label for="f-nome">Seu nome <span class="req">*</span></label>
+            <input type="text" id="f-nome" name="nome" autocomplete="name" placeholder="Ex.: Maria Silva" />
+            <span class="error-msg">Informe seu nome para continuarmos.</span>
+          </div>
+          <div class="field">
+            <label for="f-empresa">Empresa / nome do negócio</label>
+            <input type="text" id="f-empresa" name="empresa" autocomplete="organization" placeholder="Ex.: Padaria Pão Dourado" />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-whats">Seu WhatsApp <span class="req">*</span></label>
+              <input type="tel" id="f-whats" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(19) 99999-9999" />
+              <span class="error-msg">Informe um WhatsApp válido com DDD.</span>
+            </div>
+            <div class="field">
+              <label for="f-email">E-mail <span class="req">*</span></label>
+              <input type="email" id="f-email" name="email" autocomplete="email" placeholder="voce@empresa.com.br" />
+              <span class="error-msg">Informe um e-mail válido.</span>
+            </div>
+          </div>
+        </div>
+        <!-- Etapa 2 -->
+        <div class="form-step" data-step="2">
+          <div class="field">
+            <label>O que você precisa? <span class="req">*</span></label>
+            <div class="radio-grid" id="tipoProjeto">
+              <label class="radio-card"><input type="radio" name="tipo" value="Criar site novo" aria-label="Criar site novo" /><span class="rc-body"><svg aria-hidden="true"><use href="#i-layout"/></svg> Criar site novo</span></label>
+              <label class="radio-card"><input type="radio" name="tipo" value="Reformular site existente" aria-label="Reformular site existente" /><span class="rc-body"><svg aria-hidden="true"><use href="#i-refresh"/></svg> Reformular site existente</span></label>
+              <label class="radio-card"><input type="radio" name="tipo" value="Criar loja virtual" aria-label="Criar loja virtual" /><span class="rc-body"><svg aria-hidden="true"><use href="#i-cart"/></svg> Criar loja virtual</span></label>
+              <label class="radio-card"><input type="radio" name="tipo" value="Criar landing page" aria-label="Criar landing page" /><span class="rc-body"><svg aria-hidden="true"><use href="#i-target"/></svg> Criar landing page</span></label>
+              <label class="radio-card"><input type="radio" name="tipo" value="Editar ou atualizar site" aria-label="Editar ou atualizar site" /><span class="rc-body"><svg aria-hidden="true"><use href="#i-edit"/></svg> Editar ou atualizar site</span></label>
+              <label class="radio-card"><input type="radio" name="tipo" value="Manutenção de site" aria-label="Manutenção de site" /><span class="rc-body"><svg aria-hidden="true"><use href="#i-gear"/></svg> Manutenção</span></label>
+              <label class="radio-card"><input type="radio" name="tipo" value="Outro" aria-label="Outro" /><span class="rc-body"><svg aria-hidden="true"><use href="#i-puzzle"/></svg> Outro</span></label>
+            </div>
+            <span class="error-msg" id="tipoError" style="display:none">Escolha o tipo de projeto para continuar.</span>
+          </div>
+          <div class="field">
+            <label for="f-plano">Plano de interesse</label>
+            <select id="f-plano" name="plano">
+              <option value="Ainda não sei — quero uma indicação">Ainda não sei — quero uma indicação</option>
+              <option value="Start">Plano Start</option>
+              <option value="Business">Plano Business</option>
+              <option value="Premium">Plano Premium</option>
+            </select>
+          </div>
+        </div>
+        <!-- Etapa 3 -->
+        <div class="form-step" data-step="3">
+          <div class="field">
+            <label for="f-segmento">Segmento do negócio <span class="req">*</span></label>
+            <select id="f-segmento" name="segmento">
+              <option value="">Selecione o segmento…</option>
+              <option>Comércio e varejo</option>
+              <option>Restaurantes e gastronomia</option>
+              <option>Saúde e estética</option>
+              <option>Advocacia</option>
+              <option>Imobiliárias</option>
+              <option>Construção civil</option>
+              <option>Oficinas e automotivo</option>
+              <option>Educação</option>
+              <option>Tecnologia</option>
+              <option>Indústria</option>
+              <option>Turismo</option>
+              <option>Academias</option>
+              <option>Serviços profissionais</option>
+              <option>Pequenas empresas</option>
+              <option>Grandes empresas</option>
+              <option>Empreendedores individuais</option>
+              <option>Outro</option>
+            </select>
+            <span class="error-msg">Selecione o segmento do seu negócio.</span>
+          </div>
+          <div class="field">
+            <label for="f-descricao">Descreva o projeto</label>
+            <textarea id="f-descricao" name="descricao" placeholder="Conte um pouco: o que sua empresa faz, o que você espera do site, se já tem logo, fotos, textos…"></textarea>
+          </div>
+          <div class="field">
+            <label>Recursos desejados</label>
+            <div class="check-grid" id="recursosGrid">
+              <label class="check-chip"><input type="checkbox" value="Botão de WhatsApp" aria-label="Botão de WhatsApp" /><span>Botão de WhatsApp</span></label>
+              <label class="check-chip"><input type="checkbox" value="Formulário de contato" aria-label="Formulário de contato" /><span>Formulário de contato</span></label>
+              <label class="check-chip"><input type="checkbox" value="Loja virtual / pagamentos" aria-label="Loja virtual / pagamentos" /><span>Loja virtual / pagamentos</span></label>
+              <label class="check-chip"><input type="checkbox" value="Agendamento online" aria-label="Agendamento online" /><span>Agendamento online</span></label>
+              <label class="check-chip"><input type="checkbox" value="Catálogo de produtos/serviços" aria-label="Catálogo de produtos/serviços" /><span>Catálogo</span></label>
+              <label class="check-chip"><input type="checkbox" value="Blog" aria-label="Blog" /><span>Blog</span></label>
+              <label class="check-chip"><input type="checkbox" value="Integração com redes sociais" aria-label="Integração com redes sociais" /><span>Redes sociais</span></label>
+              <label class="check-chip"><input type="checkbox" value="SEO / aparecer no Google" aria-label="SEO / aparecer no Google" /><span>SEO / Google</span></label>
+              <label class="check-chip"><input type="checkbox" value="Mapa e como chegar" aria-label="Mapa e como chegar" /><span>Mapa</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-prazo">Prazo pretendido</label>
+            <select id="f-prazo" name="prazo">
+              <option value="Sem pressa definida">Sem pressa definida</option>
+              <option value="O quanto antes">O quanto antes</option>
+              <option value="Nas próximas 2 semanas">Nas próximas 2 semanas</option>
+              <option value="No próximo mês">No próximo mês</option>
+              <option value="Só estou pesquisando">Só estou pesquisando</option>
+            </select>
+          </div>
+        </div>
+        <!-- Etapa 4 -->
+        <div class="form-step" data-step="4">
+          <div class="summary-box">
+            <h4>Confira o resumo da sua solicitação</h4>
+            <dl id="summaryList"></dl>
+          </div>
+          <label class="lgpd" id="lgpdBox">
+            <input type="checkbox" id="f-lgpd" />
+            <span>Autorizo a WEB SITE PRO a utilizar os dados informados neste formulário para entrar em contato e elaborar a proposta, conforme a Lei Geral de Proteção de Dados (LGPD). <strong>*</strong></span>
+          </label>
+          <span class="error-msg" id="lgpdError" style="display:none;color:#FF8A8A;font-size:.85rem;font-weight:700;margin-top:8px">É necessário autorizar o uso dos dados para enviar.</span>
+        </div>
+        <div class="form-nav">
+          <button type="button" class="btn btn-ghost btn-back" id="btnBack" style="display:none">Voltar</button>
+          <button type="button" class="btn btn-primary" id="btnNext">Continuar <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button type="submit" class="btn btn-wa" id="btnSend" style="display:none"><svg aria-hidden="true"><use href="#i-wa"/></svg> Enviar solicitação pelo WhatsApp</button>
+        </div>
+        <p class="form-hint">Ao enviar, o WhatsApp abre com a mensagem pronta — é só apertar “enviar” por lá.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHAMADA FINAL ============ -->
+<section class="final-cta">
+  <div class="wrap reveal">
+    <span class="eyebrow" style="justify-content:center">Transformamos ideias em presença digital</span>
+    <h2>Comece hoje a construir sua <span class="grad-text">presença digital</span></h2>
+    <p>Seu próximo cliente pode estar procurando por você agora. Garanta que ele encontre a sua empresa — com um site à altura dela.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#orcamento">Quero criar meu site <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-wa" href="#contato" data-wa="Olá! Vim pelo site da WEB SITE PRO e quero tirar dúvidas sobre criar um site para o meu negócio."><svg aria-hidden="true"><use href="#i-wa"/></svg> Tirar dúvidas no WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#inicio" aria-label="WEB SITE PRO — voltar ao início">
+          <svg class="logo-mark" aria-hidden="true"><use href="#i-logo"/></svg>
+          <span class="logo-name">WEB SITE <span>PRO</span><span class="logo-tag">Agência digital</span></span>
+        </a>
+        <p>Seu negócio merece um site profissional. Criação de sites, lojas virtuais e landing pages para empresas, comércios e profissionais.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#segmentos">Segmentos</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#planos">Planos</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Sites institucionais</a></li>
+          <li><a href="#servicos">Lojas virtuais</a></li>
+          <li><a href="#servicos">Landing pages</a></li>
+          <li><a href="#servicos">Reformulação de sites</a></li>
+          <li><a href="#servicos">Manutenção e SEO</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="#contato" data-wa="Olá! Vim pelo site da WEB SITE PRO e quero mais informações.">WhatsApp: (19) 99602-3522</a></li>
+          <li><a href="#orcamento">Solicitar orçamento</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> WEB SITE PRO — Agência de criação de sites. Todos os direitos reservados.</span>
+      <span>Criação de sites profissionais · Lojas virtuais · Landing pages</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#contato" data-wa="Olá! Vim pelo site da WEB SITE PRO e quero falar com um especialista." aria-label="Falar no WhatsApp">
+  <svg aria-hidden="true"><use href="#i-wa"/></svg>
+</a>
+
+<!-- Modal de demonstração do portfólio -->
+<div class="modal-backdrop" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modal-head">
+      <div>
+        <div class="proj-cat" id="modalCat"></div>
+        <h3 id="modalTitle" style="font-size:1.4rem"></h3>
+      </div>
+      <button class="modal-close" id="modalClose" aria-label="Fechar demonstração"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="proj-screen" id="modalScreen">
+      <div class="mock-nav"><span class="mock-logo"></span><span class="mock-links"><i></i><i></i><i></i></span></div>
+      <div class="mock-h w70"></div>
+      <div class="mock-h w45"></div>
+      <div class="mock-p w85"></div>
+      <div class="mock-p w60"></div>
+      <div class="mock-btn"></div>
+    </div>
+    <p id="modalDesc"></p>
+    <div class="chips" id="modalChips"></div>
+    <p style="font-size:.85rem;color:var(--gray2)">Conceito demonstrativo — projeto fictício criado para apresentar estilo e recursos.</p>
+    <div class="actions">
+      <button class="btn btn-primary" id="modalQuote">Quero um site assim</button>
+      <button class="btn btn-ghost" id="modalBack">Voltar ao portfólio</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   CONFIGURAÇÃO — WEB SITE PRO
+   ------------------------------------------------------------
+   Número oficial de WhatsApp da empresa (com código do país
+   e DDD, só dígitos). TODOS os botões de WhatsApp do site e
+   o envio do formulário de orçamento usam esta constante.
+   Para trocar o número, altere apenas a linha abaixo.
+   ============================================================ */
+var NUMERO_WHATSAPP = "5519996023522";
+
+function waLink(mensagem) {
+  return "https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(mensagem);
+}
+
+/* Liga todos os botões marcados com data-wa ao WhatsApp oficial */
+document.querySelectorAll("[data-wa]").forEach(function (el) {
+  el.setAttribute("href", waLink(el.getAttribute("data-wa")));
+  el.setAttribute("target", "_blank");
+  el.setAttribute("rel", "noopener");
+});
+
+/* ---------- Menu móvel ---------- */
+var burger = document.getElementById("burger");
+var mobileMenu = document.getElementById("mobileMenu");
+function setMenu(open) {
+  mobileMenu.classList.toggle("open", open);
+  burger.setAttribute("aria-expanded", open ? "true" : "false");
+  burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  burger.innerHTML = '<svg aria-hidden="true"><use href="#' + (open ? "i-close" : "i-menu") + '"/></svg>';
+}
+burger.addEventListener("click", function () { setMenu(!mobileMenu.classList.contains("open")); });
+mobileMenu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+
+/* ---------- Serviços (16) ---------- */
+var SERVICOS = [
+  { icon:"i-building", titulo:"Sites institucionais", tipo:"Criar site novo",
+    desc:"Apresente sua empresa com credibilidade: quem você é, o que faz e como falar com você.",
+    itens:["Páginas sobre, serviços e contato","Design exclusivo da sua marca","Botão de WhatsApp e formulário","Estrutura preparada para o Google"] },
+  { icon:"i-store", titulo:"Sites comerciais", tipo:"Criar site novo",
+    desc:"Para comércios que querem atrair clientes da região e vender todos os dias.",
+    itens:["Vitrine de produtos e promoções","Horários, endereço e mapa","Pedidos pelo WhatsApp","SEO local para sua cidade"] },
+  { icon:"i-cart", titulo:"Lojas virtuais", tipo:"Criar loja virtual",
+    desc:"Venda online 24 horas com catálogo, carrinho e pagamento integrado.",
+    itens:["Catálogo com categorias e busca","Carrinho e checkout completos","Pix, cartão e boleto","Gestão de pedidos e estoque"] },
+  { icon:"i-target", titulo:"Landing pages", tipo:"Criar landing page",
+    desc:"Página única e focada em conversão para campanhas, lançamentos e anúncios.",
+    itens:["Chamada forte e prova de valor","Formulário ou botão de WhatsApp","Carregamento ultrarrápido","Ideal para tráfego pago"] },
+  { icon:"i-food", titulo:"Restaurantes e lanchonetes", tipo:"Criar site novo",
+    desc:"Cardápio digital, reservas e pedidos que enchem a casa e o delivery.",
+    itens:["Cardápio com fotos e preços","Pedido direto no WhatsApp","Reservas e eventos","Localização e horários"] },
+  { icon:"i-health", titulo:"Clínicas e consultórios", tipo:"Criar site novo",
+    desc:"Credibilidade e agendamento fácil para profissionais e clínicas de saúde.",
+    itens:["Especialidades e equipe","Agendamento online","Convênios atendidos","Contato rápido e seguro"] },
+  { icon:"i-scale", titulo:"Advogados", tipo:"Criar site novo",
+    desc:"Presença sóbria e profissional para escritórios e advogados autônomos.",
+    itens:["Áreas de atuação","Perfil dos profissionais","Conteúdo que gera autoridade","Canal de contato direto"] },
+  { icon:"i-home", titulo:"Imobiliárias", tipo:"Criar site novo",
+    desc:"Catálogo de imóveis com busca inteligente e contato imediato com o corretor.",
+    itens:["Busca por bairro, tipo e preço","Galeria de fotos dos imóveis","Ficha completa de cada imóvel","WhatsApp do corretor em 1 clique"] },
+  { icon:"i-wrench", titulo:"Oficinas e automotivo", tipo:"Criar site novo",
+    desc:"Serviços claros e orçamento rápido para oficinas, auto centers e estética automotiva.",
+    itens:["Lista de serviços e diferenciais","Agendamento de revisão","Orçamento pelo WhatsApp","Avaliações e localização"] },
+  { icon:"i-briefcase", titulo:"Prestadores de serviços", tipo:"Criar site novo",
+    desc:"Para quem vive de indicação: um site que mostra seu trabalho e gera pedidos.",
+    itens:["Portfólio de trabalhos realizados","Área de atendimento","Pedido de orçamento online","Depoimentos e diferenciais"] },
+  { icon:"i-user", titulo:"Profissionais autônomos", tipo:"Criar site novo",
+    desc:"Sua marca pessoal com página própria, serviços e agenda em um só lugar.",
+    itens:["Página pessoal profissional","Serviços e valores de referência","Agendamento e contato direto","Links para suas redes sociais"] },
+  { icon:"i-refresh", titulo:"Reformulação de sites antigos", tipo:"Reformular site existente",
+    desc:"Seu site atual com visual novo, rápido no celular e pronto para converter.",
+    itens:["Novo design moderno e responsivo","Conteúdo reorganizado","Velocidade otimizada","Mantemos seu domínio e e-mails"] },
+  { icon:"i-edit", titulo:"Edição e atualização", tipo:"Editar ou atualizar site",
+    desc:"Textos, fotos, preços e páginas novas no seu site atual, sem você se preocupar.",
+    itens:["Atualização de conteúdo","Novas páginas e seções","Troca de fotos e banners","Ajustes de layout"] },
+  { icon:"i-gear", titulo:"Manutenção de sites", tipo:"Manutenção de site",
+    desc:"Seu site sempre no ar, seguro e atualizado, com suporte quando precisar.",
+    itens:["Atualizações e correções","Backup e segurança","Monitoramento de funcionamento","Suporte direto no WhatsApp"] },
+  { icon:"i-gauge", titulo:"SEO e desempenho", tipo:"Outro",
+    desc:"Apareça no Google e carregue em segundos: mais visitas, mais clientes.",
+    itens:["Palavras-chave do seu ramo","Títulos e descrições otimizados","Velocidade e Core Web Vitals","SEO local e Google Meu Negócio"] },
+  { icon:"i-puzzle", titulo:"Integrações personalizadas", tipo:"Outro",
+    desc:"Conecte seu site às ferramentas que você já usa e automatize o atendimento.",
+    itens:["WhatsApp, CRM e e-mail marketing","Sistemas de agendamento e pagamento","Automações de atendimento","Funcionalidades sob medida"] }
+];
+
+var servicesGrid = document.getElementById("servicesGrid");
+servicesGrid.innerHTML = SERVICOS.map(function (s) {
+  return '<article class="card svc-card reveal">' +
+    '<div class="icon-box"><svg aria-hidden="true"><use href="#' + s.icon + '"/></svg></div>' +
+    '<h3>' + s.titulo + '</h3><p>' + s.desc + '</p>' +
+    '<ul>' + s.itens.map(function (i) { return '<li><svg aria-hidden="true"><use href="#i-check"/></svg>' + i + '</li>'; }).join("") + '</ul>' +
+    '<a class="svc-cta" href="#orcamento" data-service="' + s.titulo + '" data-tipo="' + s.tipo + '">Solicitar orçamento <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>' +
+    '</article>';
+}).join("");
+
+/* ---------- Portfólio (conceitos demonstrativos) ---------- */
+var PROJETOS = [
+  { nome:"Clínica Vitta", cat:"saude", catLabel:"Saúde", tipo:"Criar site novo",
+    grad:"linear-gradient(150deg,#0E3A4A,#0A1B2E)",
+    desc:"Site para clínica de estética e saúde com especialidades, equipe médica e agendamento online em poucos cliques.",
+    recursos:["Agendamento online","Especialidades","Equipe","WhatsApp"] },
+  { nome:"Sabor & Brasa", cat:"gastronomia", catLabel:"Gastronomia", tipo:"Criar site novo",
+    grad:"linear-gradient(150deg,#4A2410,#1E1008)",
+    desc:"Restaurante com cardápio digital ilustrado, reservas de mesa e pedidos de delivery direto no WhatsApp.",
+    recursos:["Cardápio digital","Reservas","Delivery no WhatsApp","Mapa"] },
+  { nome:"Almeida Advocacia", cat:"institucional", catLabel:"Institucional", tipo:"Criar site novo",
+    grad:"linear-gradient(150deg,#1B2A4A,#0A1220)",
+    desc:"Escritório de advocacia com áreas de atuação, perfil dos sócios e canal de contato discreto e profissional.",
+    recursos:["Áreas de atuação","Perfil da equipe","Blog jurídico","Contato direto"] },
+  { nome:"Essenza Cosméticos", cat:"ecommerce", catLabel:"E-commerce", tipo:"Criar loja virtual",
+    grad:"linear-gradient(150deg,#3D1A4A,#160A24)",
+    desc:"Loja virtual de cosméticos com catálogo completo, pagamento via Pix e cartão e recuperação de carrinho.",
+    recursos:["Catálogo completo","Pix e cartão","Cupons de desconto","Frete calculado"] },
+  { nome:"Precision Auto Center", cat:"servicos", catLabel:"Serviços", tipo:"Criar site novo",
+    grad:"linear-gradient(150deg,#123A2E,#081A14)",
+    desc:"Oficina mecânica com serviços detalhados, agendamento de revisão e orçamento rápido pelo WhatsApp.",
+    recursos:["Agendamento","Orçamento rápido","Serviços","Avaliações"] },
+  { nome:"Mercado Bom Preço", cat:"comercio", catLabel:"Comércio", tipo:"Criar site novo",
+    grad:"linear-gradient(150deg,#3A3410,#1C1808)",
+    desc:"Mercado de bairro com encarte de ofertas da semana, lista de compras e pedidos pelo WhatsApp.",
+    recursos:["Ofertas da semana","Pedidos no WhatsApp","Horários","Localização"] },
+  { nome:"Imobiliária Horizonte", cat:"institucional", catLabel:"Institucional", tipo:"Criar site novo",
+    grad:"linear-gradient(150deg,#0E2E4A,#081626)",
+    desc:"Imobiliária com busca de imóveis por bairro e preço, galeria de fotos e contato imediato com o corretor.",
+    recursos:["Busca de imóveis","Galeria de fotos","Ficha do imóvel","Corretor no WhatsApp"] },
+  { nome:"Impulso Digital — Curso", cat:"landing", catLabel:"Landing pages", tipo:"Criar landing page",
+    grad:"linear-gradient(150deg,#12305E,#0A1428)",
+    desc:"Landing page de curso online com chamada forte, depoimentos em vídeo e inscrição com pagamento integrado.",
+    recursos:["Página de vendas","Pagamento integrado","Contagem regressiva","Formulário de inscrição"] }
+];
+
+var portfolioGrid = document.getElementById("portfolioGrid");
+portfolioGrid.innerHTML = PROJETOS.map(function (p, i) {
+  return '<article class="card proj-card reveal" data-cat="' + p.cat + '">' +
+    '<div class="proj-thumb"><span class="proj-badge">Conceito demonstrativo</span>' +
+      '<div class="proj-frame"><div class="browser-bar"><i></i><i></i><i></i><span class="browser-url">demonstracao.websitespro</span></div>' +
+      '<div class="proj-screen" style="background:' + p.grad + '">' +
+        '<div class="mock-nav"><span class="mock-logo"></span><span class="mock-links"><i></i><i></i></span></div>' +
+        '<div class="mock-h w70"></div><div class="mock-h w45"></div>' +
+        '<div class="mock-p w85"></div><div class="mock-btn"></div>' +
+      '</div></div></div>' +
+    '<div class="proj-body"><div class="proj-cat">' + p.catLabel + '</div>' +
+      '<h3>' + p.nome + '</h3><p>' + p.desc + '</p>' +
+      '<div class="chips">' + p.recursos.map(function (r) { return '<span class="chip">' + r + '</span>'; }).join("") + '</div>' +
+      '<button class="btn btn-ghost btn-sm" data-demo="' + i + '">Visualizar demonstração</button>' +
+    '</div></article>';
+}).join("");
+
+/* Filtros do portfólio */
+document.querySelectorAll(".filter-btn").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    document.querySelectorAll(".filter-btn").forEach(function (b) { b.classList.remove("active"); });
+    btn.classList.add("active");
+    var f = btn.getAttribute("data-filter");
+    portfolioGrid.querySelectorAll(".proj-card").forEach(function (card) {
+      card.classList.toggle("hidden", f !== "todos" && card.getAttribute("data-cat") !== f);
+    });
+  });
+});
+
+/* Modal de demonstração */
+var modal = document.getElementById("demoModal");
+var modalProjeto = null;
+function openDemo(i) {
+  modalProjeto = PROJETOS[i];
+  document.getElementById("modalCat").textContent = modalProjeto.catLabel;
+  document.getElementById("modalTitle").textContent = modalProjeto.nome;
+  document.getElementById("modalDesc").textContent = modalProjeto.desc;
+  document.getElementById("modalScreen").style.background = modalProjeto.grad;
+  document.getElementById("modalChips").innerHTML = modalProjeto.recursos.map(function (r) { return '<span class="chip">' + r + '</span>'; }).join("");
+  modal.classList.add("open");
+  document.getElementById("modalClose").focus();
+}
+function closeDemo() { modal.classList.remove("open"); }
+portfolioGrid.addEventListener("click", function (e) {
+  var btn = e.target.closest("[data-demo]");
+  if (btn) openDemo(parseInt(btn.getAttribute("data-demo"), 10));
+});
+document.getElementById("modalClose").addEventListener("click", closeDemo);
+document.getElementById("modalBack").addEventListener("click", closeDemo);
+modal.addEventListener("click", function (e) { if (e.target === modal) closeDemo(); });
+document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closeDemo(); setMenu(false); } });
+document.getElementById("modalQuote").addEventListener("click", function () {
+  closeDemo();
+  if (modalProjeto) preselect(modalProjeto.tipo, "Vi a demonstração “" + modalProjeto.nome + "” (" + modalProjeto.catLabel + ") no portfólio e quero um site nesse estilo para o meu negócio.");
+  scrollToForm();
+});
+
+/* ---------- Pré-seleção a partir de serviços e planos ---------- */
+function preselect(tipo, descricao) {
+  if (tipo) {
+    var radio = document.querySelector('input[name="tipo"][value="' + tipo + '"]');
+    if (radio) radio.checked = true;
+  }
+  if (descricao) {
+    var ta = document.getElementById("f-descricao");
+    if (!ta.value.trim()) ta.value = descricao;
+  }
+}
+function scrollToForm() {
+  document.getElementById("orcamento").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+servicesGrid.addEventListener("click", function (e) {
+  var link = e.target.closest("[data-service]");
+  if (link) preselect(link.getAttribute("data-tipo"), "Tenho interesse no serviço: " + link.getAttribute("data-service") + ".");
+});
+document.querySelectorAll("[data-plan]").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    document.getElementById("f-plano").value = btn.getAttribute("data-plan");
+    scrollToForm();
+  });
+});
+
+/* ---------- Formulário em 4 etapas ---------- */
+var currentStep = 1;
+var steps = document.querySelectorAll(".form-step");
+var btnBack = document.getElementById("btnBack");
+var btnNext = document.getElementById("btnNext");
+var btnSend = document.getElementById("btnSend");
+var progressBar = document.getElementById("progressBar");
+
+function showStep(n) {
+  currentStep = n;
+  steps.forEach(function (s) { s.classList.toggle("active", parseInt(s.getAttribute("data-step"), 10) === n); });
+  document.querySelectorAll("[data-step-label]").forEach(function (l) {
+    l.classList.toggle("on", parseInt(l.getAttribute("data-step-label"), 10) <= n);
+  });
+  progressBar.style.width = (n * 25) + "%";
+  btnBack.style.display = n > 1 ? "" : "none";
+  btnNext.style.display = n < 4 ? "" : "none";
+  btnSend.style.display = n === 4 ? "" : "none";
+  if (n === 4) buildSummary();
+}
+function fieldOf(id) { return document.getElementById(id).closest(".field"); }
+function markInvalid(id, invalid) { fieldOf(id).classList.toggle("invalid", invalid); return !invalid; }
+
+function validateStep(n) {
+  var ok = true;
+  if (n === 1) {
+    var nome = document.getElementById("f-nome").value.trim();
+    var whats = document.getElementById("f-whats").value.replace(/\D/g, "");
+    var email = document.getElementById("f-email").value.trim();
+    ok = markInvalid("f-nome", nome.length < 2) && ok;
+    ok = markInvalid("f-whats", whats.length < 10 || whats.length > 13) && ok;
+    ok = markInvalid("f-email", !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) && ok;
+  }
+  if (n === 2) {
+    var tipo = document.querySelector('input[name="tipo"]:checked');
+    var err = document.getElementById("tipoError");
+    err.style.display = tipo ? "none" : "block";
+    err.style.color = "#FF8A8A"; err.style.fontWeight = "700"; err.style.fontSize = ".85rem"; err.style.marginTop = "8px";
+    ok = !!tipo;
+  }
+  if (n === 3) {
+    ok = markInvalid("f-segmento", !document.getElementById("f-segmento").value);
+  }
+  return ok;
+}
+
+function collectData() {
+  var tipo = document.querySelector('input[name="tipo"]:checked');
+  var recursos = Array.prototype.map.call(
+    document.querySelectorAll("#recursosGrid input:checked"),
+    function (c) { return c.value; }
+  );
+  return {
+    nome: document.getElementById("f-nome").value.trim(),
+    empresa: document.getElementById("f-empresa").value.trim(),
+    whatsapp: document.getElementById("f-whats").value.trim(),
+    email: document.getElementById("f-email").value.trim(),
+    tipo: tipo ? tipo.value : "",
+    plano: document.getElementById("f-plano").value,
+    segmento: document.getElementById("f-segmento").value,
+    descricao: document.getElementById("f-descricao").value.trim(),
+    recursos: recursos,
+    prazo: document.getElementById("f-prazo").value
+  };
+}
+function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+function buildSummary() {
+  var d = collectData();
+  var rows = [
+    ["Nome", d.nome], ["Empresa", d.empresa || "—"], ["WhatsApp", d.whatsapp],
+    ["E-mail", d.email], ["Tipo de projeto", d.tipo], ["Plano de interesse", d.plano],
+    ["Segmento", d.segmento], ["Recursos desejados", d.recursos.length ? d.recursos.join(", ") : "—"],
+    ["Prazo pretendido", d.prazo], ["Descrição", d.descricao || "—"]
+  ];
+  document.getElementById("summaryList").innerHTML = rows.map(function (r) {
+    return '<div class="row"><dt>' + r[0] + '</dt><dd>' + esc(r[1]) + '</dd></div>';
+  }).join("");
+}
+
+btnNext.addEventListener("click", function () {
+  if (validateStep(currentStep)) showStep(currentStep + 1);
+});
+btnBack.addEventListener("click", function () { showStep(currentStep - 1); });
+["f-nome", "f-whats", "f-email", "f-segmento"].forEach(function (id) {
+  document.getElementById(id).addEventListener("input", function () { fieldOf(id).classList.remove("invalid"); });
+  document.getElementById(id).addEventListener("change", function () { fieldOf(id).classList.remove("invalid"); });
+});
+document.querySelectorAll('input[name="tipo"]').forEach(function (r) {
+  r.addEventListener("change", function () { document.getElementById("tipoError").style.display = "none"; });
+});
+
+/* Máscara simples de telefone */
+document.getElementById("f-whats").addEventListener("input", function (e) {
+  var v = e.target.value.replace(/\D/g, "").slice(0, 11);
+  if (v.length > 6) v = "(" + v.slice(0, 2) + ") " + v.slice(2, 7) + "-" + v.slice(7);
+  else if (v.length > 2) v = "(" + v.slice(0, 2) + ") " + v.slice(2);
+  else if (v.length > 0) v = "(" + v;
+  e.target.value = v;
+});
+
+/* Envio: monta a mensagem completa e abre o WhatsApp da empresa */
+document.getElementById("quoteForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var lgpd = document.getElementById("f-lgpd");
+  var lgpdError = document.getElementById("lgpdError");
+  document.getElementById("lgpdBox").classList.toggle("invalid", !lgpd.checked);
+  lgpdError.style.display = lgpd.checked ? "none" : "block";
+  if (!lgpd.checked) { lgpd.focus(); return; }
+  var d = collectData();
+  var linhas = [
+    "Olá, WEB SITE PRO! Quero solicitar um orçamento pelo site.",
+    "",
+    "*Nome:* " + d.nome,
+    d.empresa ? "*Empresa:* " + d.empresa : null,
+    "*WhatsApp:* " + d.whatsapp,
+    "*E-mail:* " + d.email,
+    "*Tipo de projeto:* " + d.tipo,
+    "*Plano de interesse:* " + d.plano,
+    "*Segmento:* " + d.segmento,
+    d.recursos.length ? "*Recursos desejados:* " + d.recursos.join(", ") : null,
+    "*Prazo pretendido:* " + d.prazo,
+    d.descricao ? "*Descrição do projeto:* " + d.descricao : null,
+    "",
+    "Autorizo o uso dos meus dados para contato e elaboração da proposta (LGPD)."
+  ].filter(Boolean);
+  window.open(waLink(linhas.join("\n")), "_blank", "noopener");
+});
+document.getElementById("f-lgpd").addEventListener("change", function () {
+  document.getElementById("lgpdBox").classList.remove("invalid");
+  document.getElementById("lgpdError").style.display = "none";
+});
+
+/* ---------- Animação de entrada ---------- */
+if ("IntersectionObserver" in window) {
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+} else {
+  document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+showStep(1);
+</script>
+</body>
+</html>
