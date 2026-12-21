@@ -107,15 +107,33 @@ nav.main a:hover{color:#fff;background:rgba(22,139,255,.12)}
 .mobile-menu .btn{width:100%;margin-top:16px}
 
 /* ---------- Hero ---------- */
-.hero{padding:calc(var(--header-h) + 64px) 0 76px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(720px 420px at 82% -6%,rgba(22,139,255,.24),transparent 62%),
-  radial-gradient(560px 380px at 6% 18%,rgba(39,215,255,.13),transparent 60%),
-  linear-gradient(rgba(120,170,255,.05) 1px,transparent 1px),
-  linear-gradient(90deg,rgba(120,170,255,.05) 1px,transparent 1px);
-  background-size:auto,auto,54px 54px,54px 54px;
-  mask-image:linear-gradient(180deg,#000 55%,transparent 100%);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%)}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center}
+.hero{padding:calc(var(--header-h) + 64px) 0 76px;overflow:hidden;background:#080B12;isolation:isolate}
+/* Fundo animado leve (CSS + canvas, sem vídeo): gradiente azul/ciano em
+   movimento lento, grade suave e partículas de luz atrás do conteúdo. */
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;background:
+  radial-gradient(720px 420px at 82% -6%,rgba(22,139,255,.20),transparent 62%),
+  radial-gradient(560px 380px at 6% 18%,rgba(39,215,255,.11),transparent 60%),
+  #080B12}
+.hero-blob{position:absolute;border-radius:50%;will-change:transform}
+.hero-blob-a{width:760px;height:760px;right:-220px;top:-340px;background:radial-gradient(circle,rgba(22,139,255,.34) 0%,rgba(22,139,255,.13) 42%,transparent 68%);animation:heroDriftA 26s ease-in-out infinite alternate}
+.hero-blob-b{width:620px;height:620px;left:-240px;top:6%;background:radial-gradient(circle,rgba(39,215,255,.24) 0%,rgba(39,215,255,.09) 44%,transparent 68%);animation:heroDriftB 32s ease-in-out infinite alternate}
+.hero-blob-c{width:520px;height:520px;left:38%;bottom:-360px;background:radial-gradient(circle,rgba(22,139,255,.20) 0%,transparent 66%);animation:heroDriftC 38s ease-in-out infinite alternate}
+@keyframes heroDriftA{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-110px,70px,0) scale(1.14)}}
+@keyframes heroDriftB{from{transform:translate3d(0,0,0) scale(1.08)}to{transform:translate3d(120px,-46px,0) scale(.94)}}
+@keyframes heroDriftC{from{transform:translate3d(-50px,0,0) scale(1)}to{transform:translate3d(90px,-60px,0) scale(1.16)}}
+.hero-gridlines{position:absolute;inset:-56px;background:
+  linear-gradient(rgba(120,170,255,.055) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(120,170,255,.055) 1px,transparent 1px);
+  background-size:54px 54px;will-change:transform;
+  mask-image:linear-gradient(180deg,#000 52%,transparent 96%);-webkit-mask-image:linear-gradient(180deg,#000 52%,transparent 96%);
+  animation:heroGridPan 30s linear infinite}
+@keyframes heroGridPan{from{transform:translate3d(0,0,0)}to{transform:translate3d(54px,54px,0)}}
+#heroParticles{position:absolute;inset:0;width:100%;height:100%}
+/* Camada escura por cima do fundo, pra título, botões e cards seguirem legíveis */
+.hero-shade{position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(8,11,18,.62) 0%,rgba(8,11,18,.28) 46%,rgba(8,11,18,.10) 100%),
+  linear-gradient(180deg,rgba(8,11,18,.42) 0%,transparent 30%,transparent 68%,#080B12 100%)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center}
 .hero-badge{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border:1px solid var(--line2);border-radius:999px;background:rgba(16,27,48,.6);font-size:.85rem;font-weight:700;color:#CDE7FF}
 .hero-badge .dot{width:8px;height:8px;border-radius:50%;background:#2EE66B;box-shadow:0 0 0 4px rgba(46,230,107,.18)}
 .hero h1{font-size:clamp(2.15rem,4.6vw,3.45rem);font-weight:800;margin:22px 0 18px}
@@ -400,6 +418,8 @@ footer{border-top:1px solid var(--line);background:#060A11;padding:56px 0 calc(3
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
   .reveal{opacity:1;transform:none}
+  /* Fundo do hero parado (sem piscar): gradiente e grade estáticos */
+  .hero-blob,.hero-gridlines{animation:none!important}
 }
 </style>
 </head>
@@ -495,6 +515,14 @@ footer{border-top:1px solid var(--line);background:#060A11;padding:56px 0 calc(3
 <main>
 <!-- ============ HERO ============ -->
 <section class="hero" id="inicio">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-blob hero-blob-a"></div>
+    <div class="hero-blob hero-blob-b"></div>
+    <div class="hero-blob hero-blob-c"></div>
+    <div class="hero-gridlines"></div>
+    <canvas id="heroParticles"></canvas>
+    <div class="hero-shade"></div>
+  </div>
   <div class="wrap hero-grid">
     <div>
       <span class="hero-badge"><span class="dot"></span> Seu negócio merece um site profissional.</span>
@@ -1377,6 +1405,104 @@ if ("IntersectionObserver" in window) {
 } else {
   document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
 }
+
+/* ---------- Partículas de luz do hero (canvas leve, sem vídeo) ----------
+   Poucas partículas, movimento lento, pausa fora da tela e respeita
+   prefers-reduced-motion (desenha uma vez, parado). Não captura cliques:
+   o canvas fica dentro de .hero-bg, que tem pointer-events:none. */
+(function () {
+  var canvas = document.getElementById("heroParticles");
+  if (!canvas || !canvas.getContext) return;
+  var ctx = canvas.getContext("2d");
+  var hero = canvas.closest(".hero");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  var W = 0, H = 0, parts = [], raf = null, onScreen = true;
+  var COLORS = ["39,215,255", "22,139,255", "160,220,255"];
+
+  function build() {
+    var rect = hero.getBoundingClientRect();
+    W = Math.max(1, Math.round(rect.width));
+    H = Math.max(1, Math.round(rect.height));
+    canvas.width = W; /* resolução 1x de propósito: leve no celular */
+    canvas.height = H;
+    var count = Math.min(64, Math.max(24, Math.round(W * H / 26000)));
+    if (W < 640) count = Math.min(count, 36);
+    parts = [];
+    for (var i = 0; i < count; i++) {
+      parts.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: 0.8 + Math.random() * 1.9,
+        vx: (Math.random() - 0.5) * 0.12,
+        vy: -(0.05 + Math.random() * 0.16),
+        a: 0.18 + Math.random() * 0.5,
+        phase: Math.random() * Math.PI * 2,
+        speed: 0.4 + Math.random() * 0.9,
+        color: COLORS[i % COLORS.length]
+      });
+    }
+  }
+  function draw(t) {
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      var tw = 0.65 + 0.35 * Math.sin(p.phase + t * 0.001 * p.speed);
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(" + p.color + "," + (p.a * tw).toFixed(3) + ")";
+      ctx.fill();
+      if (p.r > 2) { /* halo suave só nas maiores */
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r * 3.2, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(" + p.color + "," + (p.a * tw * 0.10).toFixed(3) + ")";
+        ctx.fill();
+      }
+    }
+  }
+  function step(t) {
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      p.x += p.vx + Math.sin(p.phase + t * 0.0004) * 0.05;
+      p.y += p.vy;
+      if (p.y < -6) { p.y = H + 6; p.x = Math.random() * W; }
+      if (p.x < -6) p.x = W + 6;
+      if (p.x > W + 6) p.x = -6;
+    }
+    draw(t);
+    raf = requestAnimationFrame(step);
+  }
+  function start() {
+    if (raf !== null || reduceMotion.matches || !onScreen || document.hidden) return;
+    raf = requestAnimationFrame(step);
+  }
+  function stop() {
+    if (raf !== null) { cancelAnimationFrame(raf); raf = null; }
+  }
+  function refresh() {
+    build();
+    if (reduceMotion.matches) { stop(); draw(0); }
+    else { draw(performance.now()); start(); }
+  }
+
+  var resizeTimer = null;
+  window.addEventListener("resize", function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(refresh, 180);
+  }, { passive: true });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) stop(); else start();
+  });
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (entries) {
+      onScreen = entries[0].isIntersecting;
+      if (onScreen) start(); else stop();
+    }, { threshold: 0 }).observe(hero);
+  }
+  if (reduceMotion.addEventListener) {
+    reduceMotion.addEventListener("change", refresh);
+  }
+  refresh();
+})();
 
 document.getElementById("year").textContent = new Date().getFullYear();
 showStep(1);
